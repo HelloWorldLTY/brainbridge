@@ -1,4 +1,4 @@
-# This is the code repo for the paper: scBigBrain Characterizes Key Factors affecting Alzheimer's Disease and Associated Phenotypes
+# This is the code repo for the paper: BrainBridge Characterizes Key Factors affecting Alzheimer's Disease and Associated Phenotypes
 
 ## Installation 🤔
 
